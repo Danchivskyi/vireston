@@ -499,12 +499,17 @@ footer{padding:56px 0 32px; border-top:1px solid var(--border); background:var(-
 .szbi-steps p, .first-steps p{font-size:14px; color:var(--text-dim); margin-top:2px;}
 
 .train-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
-.train{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:28px; border-top:2px solid var(--green);}
+.train{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:28px; border-top:2px solid var(--green); display:flex; flex-direction:column;}
 .train-who{font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:0.08em; color:var(--green); margin-bottom:10px;}
 .train h3{font-size:19px; margin-bottom:16px;}
 .train ul{display:grid; gap:9px;}
 .train li{font-size:14px; color:var(--text-dim); display:flex; gap:10px; align-items:baseline;}
 .train li::before{content:'→'; font-family:var(--mono); color:var(--green); font-size:12px;}
+.train-topic{margin-top:auto; padding-top:22px;}
+.train-topic span{font-family:var(--mono); font-size:11px; color:var(--text-dim);}
+.train-topic p{margin-top:6px; font-family:var(--display); font-weight:600; font-size:16px; line-height:1.35; color:var(--text);}
+.train-ask{margin-top:16px; font-size:14px; font-weight:500; color:var(--green);}
+.train-ask:hover, .tl-late a:hover{text-decoration:underline;}
 .train-foot{display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; margin-top:28px;}
 .train-formats{display:flex; flex-wrap:wrap; gap:9px;}
 
@@ -522,6 +527,8 @@ footer{padding:56px 0 32px; border-top:1px solid var(--border); background:var(-
 .tl-item.next .tl-date{color:var(--amber);}
 .tl-item.done .tl-date{color:var(--green);}
 .tl-what{font-family:var(--display); font-weight:600; font-size:16px; line-height:1.35;}
+.tl-late{margin-top:8px; font-size:13px; line-height:1.45; color:var(--text-dim);}
+.tl-late a{color:var(--amber);}
 .ksc-layout{display:grid; grid-template-columns:1.2fr 1fr; gap:48px; align-items:start;}
 .ksc-layout > *{min-width:0;}
 .ksc-duties h3{font-size:20px; margin-bottom:18px;}
